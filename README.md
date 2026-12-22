@@ -1,5 +1,8 @@
 <h1 align="center">ai-job-application</h1>
 
+> [!IMPORTANT]
+> Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills/tree/main/ai-job-application). This repo is archived and gets no updates.
+
 <p align="center">
   <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/built%20for-Claude%20Code-D97757" alt="built for Claude Code"></a>
   <a href="https://www.npmjs.com/package/ai-job-application"><img src="https://img.shields.io/npm/v/ai-job-application?logo=npm&color=orange" alt="npm version"></a>
